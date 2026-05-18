@@ -1,0 +1,145 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a0b0e;
+  color: #e6e8ec;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+main {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 90px 32px 60px;
+}
+
+.shield {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: #7f1d1d;
+  border: 2px solid #dc2626;
+  margin-bottom: 28px;
+  position: relative;
+}
+.shield::before {
+  content: '!';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #fecaca;
+  line-height: 1;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 14px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #b5bcc8;
+  margin: 0 0 28px;
+}
+
+.url-block {
+  background: #1a1f2c;
+  border: 1px solid #2a3142;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.url-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #6b7280;
+}
+.url {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: #fca5a5;
+  word-break: break-all;
+  line-height: 1.4;
+}
+
+.reasons {
+  background: #14171f;
+  border: 1px solid #1f242e;
+  border-radius: 10px;
+  padding: 18px 20px 14px;
+  margin-bottom: 28px;
+}
+.reasons:empty { display: none; }
+.reasons h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #9ca3af;
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+.reasons ul {
+  margin: 0;
+  padding: 0 0 0 18px;
+  list-style: disc;
+}
+.reasons li {
+  font-size: 14px;
+  color: #d1d5db;
+  margin: 6px 0;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 500;
+}
+.primary {
+  background: #fff;
+  color: #0a0b0e;
+  font-weight: 600;
+}
+.primary:hover {
+  background: #f3f4f6;
+}
+.ghost {
+  background: transparent;
+  color: #9ca3af;
+  border: 1px solid #2a3142;
+}
+.ghost:hover {
+  background: #1a1f2c;
+  color: #d1d5db;
+}
+
+.foot {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}

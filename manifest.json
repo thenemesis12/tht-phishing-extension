@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Oltalama Tespit",
+  "version": "0.1.0",
+  "description": "Şüpheli ve sahte web sitelerini ziyaret etmeden önce uyarır.",
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Oltalama Tespit"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": [
+    "storage",
+    "tabs",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}

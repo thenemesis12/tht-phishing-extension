@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Uyarı: oltalama tehlikesi</title>
+  <link rel="stylesheet" href="warning.css">
+</head>
+<body>
+  <main>
+    <div class="shield"></div>
+    <h1>Bu sayfayı açmak tehlikeli olabilir</h1>
+    <p class="lead">Açmaya çalıştığınız adres oltalama olabileceğine dair işaretler taşıyor. Şifre, kart bilgisi veya kişisel veri girmeyin.</p>
+
+    <div class="url-block">
+      <span class="url-label">Gitmek istediğiniz adres</span>
+      <span class="url" id="urlText"></span>
+    </div>
+
+    <section class="reasons" id="reasons"></section>
+
+    <div class="actions">
+      <button class="primary" id="goBack">Geri dön</button>
+      <button class="ghost" id="proceed">Yine de devam et</button>
+    </div>
+
+    <p class="foot">Bu oturum boyunca "devam et" derseniz adres tekrar engellenmez. Tarayıcıyı kapatıp açtığınızda uyarı geri gelir.</p>
+  </main>
+  <script type="module" src="warning.js"></script>
+</body>
+</html>
